@@ -4,7 +4,7 @@ import { Activity, ArrowLeft, ArrowRight, ArrowUpRight, Cpu, ExternalLink, Layer
 import { useLang } from '@/lib/i18n';
 import { useFileExists, useResolvedImages } from '@/lib/hooks';
 import { shotCandidates } from '@/lib/shots';
-import { ecosystem, plantBadges, plantDigital, plantFlow, plantGallery, plantMarkers, plantDashboards, plantMetrics, plantPhysical, plantRecognition, plantSteps, plantStack, plantTech } from '@/data/plant';
+import { ecosystem, plantBadges, plantDigital, plantFlow, plantGallery, plantMarkers, plantMetrics, plantPhysical, plantRecognition, plantSteps, plantStack, plantTech } from '@/data/plant';
 import { Cover, Lightbox, prefillContact, Reveal, SectionHead, Thumb } from '@/components/ui';
 import Contact from '@/components/Contact';
 
@@ -14,7 +14,6 @@ export default function SmartPlantPage() {
   const gallery = plantGallery.filter(g => existing.includes(g.src));
   const [lb, setLb] = useState<number | null>(null);
   const [stackLb, setStackLb] = useState<number | null>(null);
-  const [dashLb, setDashLb] = useState<number | null>(null);
   const [marker, setMarker] = useState(0);
   const video = useFileExists('/assets/smart-plant/demo.mp4', 'video');
   const metrics = plantMetrics.filter(m => m.value.trim());
@@ -82,28 +81,12 @@ export default function SmartPlantPage() {
 
       <section className="section">
         <div className="wrap">
-          <Reveal><SectionHead label={x('The technical chain', 'La chaîne technique', 'Die technische Kette')} title={x('From sensor to dashboard', 'Du capteur au dashboard', 'Vom Sensor zum Dashboard')} intro={x('The technical chain behind Smart Plant: from the sensors to the database.', 'La chaîne technique derrière Smart Plant : des capteurs jusqu’à la base de données.', 'Die technische Kette hinter Smart Plant: von den Sensoren bis zur Datenbank.')} /></Reveal>
+          <Reveal><SectionHead label={x('The technical chain', 'La chaîne technique', 'Die technische Kette')} title={x('From sensor to dashboard', 'Du capteur au dashboard', 'Vom Sensor zum Dashboard')} intro={x('From the sensor to the farmer: the complete Smart Plant chain.', 'Du capteur jusqu’à l’agriculteur : la chaîne complète de Smart Plant.', 'Vom Sensor bis zum Landwirt: die komplette Smart-Plant-Kette.')} /></Reveal>
           <div className="grid gap-4 md:grid-cols-2">
             {plantStack.map((s, i) => (
               <article key={s.n} className="card flex flex-col overflow-hidden">
-                <div className="p-5 pb-4"><span className="mono text-[11px] text-primary">{s.n}</span><h3 className="mt-2 text-lg font-semibold tracking-[-.03em]">{t(s.title)}</h3><p className="mt-2 text-sm leading-6 text-muted-foreground">{t(s.text)}</p></div>
-                <button onClick={() => setStackLb(i)} aria-label={`${t(s.title)} — ${x('enlarge image', 'agrandir l’image', 'Bild vergrößern')}`} className="relative mt-auto aspect-[16/10] w-full cursor-zoom-in border-t border-border bg-muted">
-                  <img src={`/assets/smart-plant/stack/${s.file}`} alt={t(s.alt)} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-contain p-3" />
-                </button>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="wrap">
-          <Reveal><SectionHead label={x('Analysis & use', 'Analyse & usage', 'Analyse & Nutzung')} title={x('From data to decisions', 'Des données à la décision', 'Von Daten zu Entscheidungen')} intro={x('What Smart Plant does with the measurements: analysis for the expert, a simple view for the farmer.', 'Ce que Smart Plant fait des mesures : analyse pour l’expert, lecture simple pour l’agriculteur.', 'Was Smart Plant mit den Messwerten macht: Analyse für den Experten, eine einfache Ansicht für den Landwirt.')} /></Reveal>
-          <div className="grid gap-4 md:grid-cols-2">
-            {plantDashboards.map((s, i) => (
-              <article key={s.n} className="card flex flex-col overflow-hidden">
                 <div className="p-5 pb-4"><span className="mono text-[11px] text-primary">{s.n}</span><h3 className="mt-2 text-lg font-semibold tracking-[-.03em]">{t(s.title)}</h3><p className="mt-2 text-sm leading-6 text-muted-foreground">{t(s.text)}</p>{s.tags && <div className="mt-4 flex flex-wrap gap-2">{tl(s.tags).map(tag => <span key={tag} className="pill">{tag}</span>)}</div>}</div>
-                <button onClick={() => setDashLb(i)} aria-label={`${t(s.title)} — ${x('enlarge image', 'agrandir l’image', 'Bild vergrößern')}`} className="relative mt-auto aspect-[16/10] w-full cursor-zoom-in border-t border-border bg-muted">
+                <button onClick={() => setStackLb(i)} aria-label={`${t(s.title)} — ${x('enlarge image', 'agrandir l’image', 'Bild vergrößern')}`} className="relative mt-auto aspect-[16/10] w-full cursor-zoom-in border-t border-border bg-muted">
                   <img src={`/assets/smart-plant/stack/${s.file}`} alt={t(s.alt)} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-contain p-3" />
                 </button>
               </article>
@@ -178,7 +161,6 @@ export default function SmartPlantPage() {
 
       <Contact />
       <Lightbox items={plantStack.map(s => ({ src: `/assets/smart-plant/stack/${s.file}`, caption: `${s.n} · ${t(s.title)}` }))} index={stackLb} onClose={() => setStackLb(null)} onIndex={setStackLb} />
-      <Lightbox items={plantDashboards.map(s => ({ src: `/assets/smart-plant/stack/${s.file}`, caption: `${s.n} · ${t(s.title)}` }))} index={dashLb} onClose={() => setDashLb(null)} onIndex={setDashLb} />
       <Lightbox items={gallery.map(g => ({ src: g.src, caption: t(g.caption) }))} index={lb} onClose={() => setLb(null)} onIndex={setLb} />
     </div>
   );
