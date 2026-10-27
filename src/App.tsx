@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { Route, Switch, useLocation } from 'wouter';
+import { Analytics } from '@vercel/analytics/react';
 import { LangProvider, useLang } from '@/lib/i18n';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -49,6 +50,7 @@ export default function App() {
         </Switch>
       </main>
       <Footer />
+      <Analytics />
     </LangProvider>
   );
 }
