@@ -104,7 +104,7 @@ export default function SmartPlantPage() {
               <article key={s.n} className="card flex flex-col overflow-hidden">
                 <div className="p-5 pb-4"><span className="mono text-[11px] text-primary">{s.n}</span><h3 className="mt-2 text-lg font-semibold tracking-[-.03em]">{t(s.title)}</h3><p className="mt-2 text-sm leading-6 text-muted-foreground">{t(s.text)}</p>{s.tags && <div className="mt-4 flex flex-wrap gap-2">{tl(s.tags).map(tag => <span key={tag} className="pill">{tag}</span>)}</div>}</div>
                 <button onClick={() => setDashLb(i)} aria-label={`${t(s.title)} — ${x('enlarge image', 'agrandir l’image', 'Bild vergrößern')}`} className="relative mt-auto aspect-[16/10] w-full cursor-zoom-in border-t border-border bg-muted">
-                  <img src={`/assets/smart-plant/dashboard/${s.file}`} alt={t(s.alt)} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-contain p-3" />
+                  <img src={`/assets/smart-plant/stack/${s.file}`} alt={t(s.alt)} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-contain p-3" />
                 </button>
               </article>
             ))}
@@ -178,7 +178,7 @@ export default function SmartPlantPage() {
 
       <Contact />
       <Lightbox items={plantStack.map(s => ({ src: `/assets/smart-plant/stack/${s.file}`, caption: `${s.n} · ${t(s.title)}` }))} index={stackLb} onClose={() => setStackLb(null)} onIndex={setStackLb} />
-      <Lightbox items={plantDashboards.map(s => ({ src: `/assets/smart-plant/dashboard/${s.file}`, caption: `${s.n} · ${t(s.title)}` }))} index={dashLb} onClose={() => setDashLb(null)} onIndex={setDashLb} />
+      <Lightbox items={plantDashboards.map(s => ({ src: `/assets/smart-plant/stack/${s.file}`, caption: `${s.n} · ${t(s.title)}` }))} index={dashLb} onClose={() => setDashLb(null)} onIndex={setDashLb} />
       <Lightbox items={gallery.map(g => ({ src: g.src, caption: t(g.caption) }))} index={lb} onClose={() => setLb(null)} onIndex={setLb} />
     </div>
   );
