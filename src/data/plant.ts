@@ -1,7 +1,7 @@
 import { t, tl } from '@/lib/t';
 
 export const plantBadges = [
-  t('“Projet Innovant” label · Jan 2026', 'Label « Projet Innovant » · janv. 2026', '„Projet Innovant“-Label · Jan. 2026'),
+  t('“Projet Innovant” label · Jan 2026', 'Label « Projet Innovant » · janv. 2026', 'Gütesiegel „Innovatives Projekt“ · Jan. 2026'),
   t('GIZ-supported', 'Soutenu par la GIZ', 'Von der GIZ unterstützt'),
   t('Incubated at UMMTO', 'Incubé à l’UMMTO', 'Am UMMTO inkubiert'),
   t('Fast-Track 2025', 'Fast-Track 2025', 'Fast-Track 2025'),
@@ -75,8 +75,8 @@ export const plantStack = [
 export const plantRecognition = [
   { when: t('2025', '2025', '2025'), what: t('GIZ Algerian-German cooperation · Green & Digital Economic Development programme', 'Coopération algéro-allemande GIZ · programme de développement économique vert et numérique', 'Algerisch-deutsche GIZ-Kooperation · Programm für grüne und digitale Wirtschaftsentwicklung') },
   { when: t('2025', '2025', '2025'), what: t('Selected for the Fast-Track', 'Sélectionné au Fast-Track', 'Für den Fast-Track ausgewählt') },
-  { when: t('Sep 2025', 'sept. 2025', 'Sept. 2025'), what: t('Start-up Diploma', 'Diplôme Startup', 'Start-up-Diplom') },
-  { when: t('28 Jan 2026', '28 janv. 2026', '28. Jan. 2026'), what: t('“Projet Innovant” label, Ministry of Startups', 'Label « Projet Innovant », ministère des Startups', '„Projet Innovant“-Label, Startup-Ministerium') },
+  { when: t('30 Nov 2025', '30 nov. 2025', '30. Nov. 2025'), what: t('Start-up Diploma', 'Diplôme Startup', 'Startup-Diplom – Erfindungspatent') },
+  { when: t('28 Jan 2026', '28 janv. 2026', '28. Jan. 2026'), what: t('“Projet Innovant” label, Ministry of Startups', 'Label « Projet Innovant », ministère des Startups', 'Gütesiegel „Innovatives Projekt“, Startup-Ministerium') },
 ];
 
 export const plantTech = ['ESP32', 'Arduino', 'Raspberry Pi', 'MQTT', 'Wi-Fi', 'WebSockets', 'Python', 'Computer Vision', 'Flutter', 'Firebase', 'InfluxDB', 'Node-RED', 'React']; // TODO confirm each
