@@ -37,7 +37,7 @@ export default function About() {
             <div className="card p-6">
               <span className="eyebrow flex items-center gap-2"><GraduationCap size={14} />{x('Teaching · UMMTO', 'Enseignement · UMMTO', 'Lehre · UMMTO')}</span>
               <p className="mt-3 text-sm leading-6 text-muted-foreground">
-                {x('Part-time university lecturer since February 2026: Computer Structure & Applications (hardware fundamentals, processor architecture, memory management, I/O, algorithmics) and Free & Open Source Software (Linux, SQL, GitHub).', 'Enseignant vacataire depuis février 2026 : Structure des ordinateurs et applications (matériel, architecture des processeurs, mémoire, entrées/sorties, algorithmique) et Logiciels libres (Linux, SQL, GitHub).', 'Lehrbeauftragter an der Universität seit Februar 2026: Rechnerstruktur und Anwendungen (Hardwaregrundlagen, Prozessorarchitektur, Speicherverwaltung, E/A, Algorithmik) sowie Freie und Open-Source-Software (Linux, SQL, GitHub).')}
+                {x('Part-time university lecturer since February 2026: Computer Structure & Applications (hardware fundamentals, processor architecture, memory management, I/O, algorithmics) and Free & Open Source Software (Linux, SQL, GitHub).', 'Enseignant vacataire depuis février 2026 : Structure des ordinateurs et applications (matériel, architecture des processeurs, mémoire, entrées/sorties, algorithmique) et Logiciels libres (Linux, SQL, GitHub).', 'Lehrbeauftragter, Feb. 2026 – heute: Rechnerstruktur und Anwendungen (Hardwaregrundlagen, Prozessorarchitektur, Speicherverwaltung, E/A, Algorithmik) sowie Freie und Open-Source-Software (Linux, SQL, GitHub).')}
               </p>
             </div>
             <div className="card p-6">
