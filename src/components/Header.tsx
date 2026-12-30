@@ -39,8 +39,8 @@ export default function Header() {
     <header className="fixed inset-x-0 top-0 z-40 border-b border-border/70 bg-background/80 backdrop-blur-xl">
       <div className="wrap flex h-[72px] items-center justify-between gap-4">
         <Link href="/" className="flex shrink-0 items-center gap-3" aria-label={x('Home', 'Accueil', 'Startseite')}>
-          <span className="grid h-10 w-10 place-items-center rounded-xl border border-primary/40 font-semibold tracking-[-.08em] text-primary">YB</span>
-          <span className="hidden text-sm font-semibold sm:block">Youghorta <span className="text-muted-foreground">Bouzid</span></span>
+          <span className="grid h-10 w-10 place-items-center rounded-xl border border-primary/40 font-semibold tracking-[-.08em] text-primary">YM</span>
+          <span className="hidden text-sm font-semibold sm:block">Youghorta <span className="text-muted-foreground">Mahammed</span></span>
         </Link>
         <nav className="hidden items-center gap-5 xl:flex" aria-label={x('Main navigation', 'Navigation principale', 'Hauptnavigation')}>
           {nav.map(n => <a key={n.id} href={href(n.id)} className="text-[13px] text-muted-foreground transition-colors hover:text-foreground">{tr(n.label)}</a>)}
