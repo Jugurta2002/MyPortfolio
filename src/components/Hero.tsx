@@ -17,7 +17,7 @@ function Orbit() {
       <div className="floaty absolute bottom-[8%] right-[18%] rounded-2xl border border-border bg-card p-3"><Activity size={18} className="text-primary" /></div>
       <div className="absolute inset-[30%] grid place-items-center rounded-full border border-primary/50 bg-background shadow-[0_0_70px_color-mix(in_srgb,var(--primary)_18%,transparent)]">
         <div className="text-center">
-          <div className="text-4xl font-semibold tracking-[-.1em]">Y<span className="text-primary">B</span></div>
+          <div className="text-4xl font-semibold tracking-[-.1em]">Y<span className="text-primary">M</span></div>
           <div className="mono mt-1 text-[8px] uppercase leading-tight tracking-[.14em] text-muted-foreground">{x('Intelligent', 'Systèmes', 'Intelligente')}<br />{x('Systems', 'intelligents', 'Systeme')}</div>
         </div>
       </div>
@@ -45,7 +45,7 @@ export default function Hero() {
             <span className="h-px w-10 bg-border" /><span className="mono text-[11px] text-muted-foreground">01 / 04</span>
           </div>
           <h1 className="reveal reveal-2 text-[clamp(3rem,8.2vw,6.8rem)] font-semibold leading-[.92] tracking-[-.07em]">
-            <span className="block">Youghorta</span><span className="block text-primary">Bouzid</span><span className="block text-primary">Mahammed</span>
+            <span className="block">Youghorta</span><span className="block text-primary">Mahammed</span>
           </h1>
           <p className="reveal reveal-3 mono mt-6 text-sm text-primary">{'// '}{x('IoT & Intelligent Systems', 'IoT & systèmes intelligents', 'IoT & Intelligente Systeme')}</p>
           <p className="reveal reveal-3 mt-5 max-w-xl text-2xl font-medium leading-tight tracking-[-.04em] sm:text-[1.75rem]">
