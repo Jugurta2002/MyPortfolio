@@ -225,7 +225,7 @@ export const featuredOrder = ['doctordz', 'katywarm'];
 /** Headline numbers, computed from the data above. */
 const counted = projects.filter(p => p.counted !== false);
 export const siteStats = {
-  projects: counted.length,
+  projects: projects.length,
   delivered: counted.filter(p => p.status !== 'progress' && p.status !== 'prototype').length,
   platforms: 4, // web, mobile, desktop, IoT / embedded
   years: '3+',
