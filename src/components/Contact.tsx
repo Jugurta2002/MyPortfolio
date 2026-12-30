@@ -23,7 +23,13 @@ export default function Contact() {
     if (!valid) return;
     setState('sending'); setErrorText('');
     try {
-      const r = await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(form) });
+      if (form.website) { setState('ok'); setForm(empty); return; }
+      const { website, ...data } = form;
+      const r = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ ...data, access_key: 'c71cdb10-e4bb-4535-b302-0689fd9f1e22' }),
+      });
       if (!r.ok) {
         const body = await r.text().catch(() => '');
         console.error('[contact] HTTP', r.status, r.statusText, body);
