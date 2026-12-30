@@ -15,7 +15,7 @@ const statusLabel: Record<Status, ReturnType<typeof mk>> = {
   progress: mk('In progress · Confidential', 'En cours · Confidentiel', 'In Arbeit · Vertraulich'),
   demo: mk('Demo · not finalized', 'Démo · non finalisée', 'Demo · nicht finalisiert'),
   confidential: mk('Confidential client', 'Client confidentiel', 'Vertraulicher Kunde'),
-  internship: mk('Internship', 'Stage', 'Praktikum'),
+  internship: mk('Internship', 'Stage', 'Praktikum als Odoo-Entwickler'),
   prototype: mk('Prototype · Confidential', 'Prototype · Confidentiel', 'Prototyp · Vertraulich'),
   presentation: mk('Presentation page', 'Page de présentation', 'Präsentationsseite'),
   academic: mk('Academic', 'Académique', 'Akademisch'),
