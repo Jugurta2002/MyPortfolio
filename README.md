@@ -6,7 +6,7 @@ React + Vite + TypeScript + Tailwind v4. Languages: EN / FR / DE. Express serves
     npm install
     npm run dev                  # site on :5173, API on :5000
     npm run build && npm start   # production on :5000 (Replit)
-
+z
 ## Secrets
 RESEND_API_KEY, CONTACT_TO_EMAIL, (optional) RESEND_FROM_EMAIL  — never in the code.
 
