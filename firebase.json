@@ -1,0 +1,8 @@
+{
+  "hosting": {
+    "site": "jugurtamahammed-portfolio",
+    "public": "dist",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [{ "regex": "^[^.]*$", "destination": "/index.html" }]
+  }
+}
